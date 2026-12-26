@@ -13052,7 +13052,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11285",
 		"jp_text": "BP「にゃんたしーすたー記念ポスター」",
-		"tr_text": "BP「냥타시 스타 기념 포스터」",
+		"tr_text": "BP「냥타시스타 기념 포스터」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13723,7 +13723,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11353",
 		"jp_text": "BP「ワフウ：マットB」",
-		"tr_text": "BP「와후：매트B」",
+		"tr_text": "BP「일본풍：매트B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13734,7 +13734,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11354",
 		"jp_text": "BP「ワフウ：座椅子B」",
-		"tr_text": "BP「와후：좌식 의자B」",
+		"tr_text": "BP「일본풍：좌식 의자B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13745,7 +13745,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11355",
 		"jp_text": "BP「ワフウ：椅子B」",
-		"tr_text": "BP「와후：의자B」",
+		"tr_text": "BP「일본풍：의자B」",
 		"jp_explain": "アクセスすると\n座れるビルドパーツ。",
 		"tr_explain": "액세스하면\n앉을 수 있는 빌드 파츠."
 	},
@@ -13756,7 +13756,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11356",
 		"jp_text": "BP「ワフウ：布団B」",
-		"tr_text": "BP「와후：이불B」",
+		"tr_text": "BP「일본풍：이불B」",
 		"jp_explain": "アクセスすると\n横になれるビルドパーツ。",
 		"tr_explain": "액세스하면\n누울 수 있는 빌드 파츠."
 	},
@@ -13767,7 +13767,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11357",
 		"jp_text": "BP「ワフウ：座布団B」",
-		"tr_text": "BP「와후：방석B」",
+		"tr_text": "BP「일본풍：방석B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13778,7 +13778,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11358",
 		"jp_text": "BP「ワフウ：テーブル/2」",
-		"tr_text": "BP「와후：테이블/2」",
+		"tr_text": "BP「일본풍：테이블/2」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13789,7 +13789,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11359",
 		"jp_text": "BP「ワフウ：テーブルB/2」",
-		"tr_text": "BP「와후：테이블B/2」",
+		"tr_text": "BP「일본풍：테이블B/2」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13800,7 +13800,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11360",
 		"jp_text": "BP「ワフウ：机B」",
-		"tr_text": "BP「와후：책상B」",
+		"tr_text": "BP「일본풍：책상B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13811,7 +13811,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11361",
 		"jp_text": "BP「ワフウ：収納棚B」",
-		"tr_text": "BP「와후：수납 선반B」",
+		"tr_text": "BP「일본풍：수납 선반B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13822,7 +13822,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11362",
 		"jp_text": "BP「ワフウ：スタンドライトB」",
-		"tr_text": "BP「와후：스탠드 라이트B」",
+		"tr_text": "BP「일본풍：스탠드 라이트B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13833,7 +13833,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11363",
 		"jp_text": "BP「ワフウ：シーリングライトB」",
-		"tr_text": "BP「와후：실링 라이트B」",
+		"tr_text": "BP「일본풍：천장 조명B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13877,7 +13877,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11367",
 		"jp_text": "BP「ハートフルギフトB」",
-		"tr_text": "BP「하트풀 기프트B」",
+		"tr_text": "BP「마음을 담은 선물B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13888,7 +13888,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11368",
 		"jp_text": "BP「ピュアフルギフトB」",
-		"tr_text": "BP「퓨어풀 기프트B」",
+		"tr_text": "BP「순수함이 가득한 선물B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13932,7 +13932,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11372",
 		"jp_text": "BP「ワノシェルフB」",
-		"tr_text": "BP「와노 셸프B」",
+		"tr_text": "BP「와노 선반B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -13943,7 +13943,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11373",
 		"jp_text": "BP「ワノシーリングライトB」",
-		"tr_text": "BP「와노 실링 라이트B」",
+		"tr_text": "BP「와노 천장 조명B」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
@@ -14251,7 +14251,7 @@
 		"icon": "999999999",
 		"__key": "Item:int4:3,97,0,11405",
 		"jp_text": "BP「超・創世祭記念ポスターC」",
-		"tr_text": "BP「초창세제 기념 포스터 C」",
+		"tr_text": "BP「초 창세제 기념 포스터C」",
 		"jp_explain": "",
 		"tr_explain": ""
 	},
